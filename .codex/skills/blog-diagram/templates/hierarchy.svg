@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-labelledby="title desc">
+  <title id="title">商品カテゴリ</title>
+  <desc id="desc">商品を食品、衣類、雑貨に分類する</desc>
+  <rect width="720" height="400" rx="20" fill="#111827"/>
+  <g font-family="system-ui, sans-serif" font-weight="600" text-anchor="middle">
+    <text x="360" y="65" font-size="36" fill="#f3f4f6">商品カテゴリ</text>
+    <path d="M360 184V280 M130 280V232H590V280" fill="none" stroke="#a5b4fc" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="264" y="108" width="192" height="76" rx="14" fill="#3730a3" stroke="#6b7280"/>
+    <text x="360" y="156" font-size="28" fill="#f3f4f6">商品</text>
+    <rect x="34" y="280" width="192" height="76" rx="14" fill="#1f2937" stroke="#6b7280"/>
+    <text x="130" y="328" font-size="28" fill="#f3f4f6">食品</text>
+    <rect x="264" y="280" width="192" height="76" rx="14" fill="#1f2937" stroke="#6b7280"/>
+    <text x="360" y="328" font-size="28" fill="#f3f4f6">衣類</text>
+    <rect x="494" y="280" width="192" height="76" rx="14" fill="#1f2937" stroke="#6b7280"/>
+    <text x="590" y="328" font-size="28" fill="#f3f4f6">雑貨</text>
+  </g>
+</svg>
