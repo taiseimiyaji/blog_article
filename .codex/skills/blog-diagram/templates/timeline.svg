@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-labelledby="title desc">
+  <title id="title">移行のスケジュール</title>
+  <desc id="desc">4月の検証から5月の並行運用を経て6月に切り替える</desc>
+  <rect width="720" height="400" rx="20" fill="#111827"/>
+  <g font-family="system-ui, sans-serif" font-weight="600" text-anchor="middle">
+    <text x="360" y="65" font-size="36" fill="#f3f4f6">移行のスケジュール</text>
+    <path d="M90 220H630" fill="none" stroke="#a5b4fc" stroke-width="4" stroke-linejoin="round"/>
+    <text x="126" y="162" font-size="32" fill="#a5b4fc">4月</text>
+    <circle cx="126" cy="220" r="16" fill="#6366f1" stroke="#f3f4f6" stroke-width="3"/>
+    <text x="126" y="304" font-size="32" fill="#f3f4f6">検証</text>
+    <text x="360" y="162" font-size="32" fill="#a5b4fc">5月</text>
+    <circle cx="360" cy="220" r="16" fill="#6366f1" stroke="#f3f4f6" stroke-width="3"/>
+    <text x="360" y="304" font-size="32" fill="#f3f4f6">並行運用</text>
+    <text x="594" y="162" font-size="32" fill="#a5b4fc">6月</text>
+    <circle cx="594" cy="220" r="16" fill="#6366f1" stroke="#f3f4f6" stroke-width="3"/>
+    <text x="594" y="304" font-size="32" fill="#f3f4f6">切り替え</text>
+  </g>
+</svg>

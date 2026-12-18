@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-labelledby="title desc">
+  <title id="title">検索方法の比較</title>
+  <desc id="desc">全件走査と索引検索の探索範囲の違い</desc>
+  <rect width="720" height="400" rx="20" fill="#111827"/>
+  <g font-family="system-ui, sans-serif" font-weight="600" text-anchor="middle">
+    <text x="360" y="65" font-size="36" fill="#f3f4f6">検索方法の比較</text>
+    <rect x="52" y="108" width="296" height="248" rx="14" fill="#1f2937" stroke="#6b7280"/>
+    <text x="200" y="165" font-size="32" fill="#f3f4f6">全件走査</text>
+    <rect x="82" y="207" width="34" height="48" rx="5" fill="#6366f1" stroke="#9ca3af"/>
+    <rect x="122" y="207" width="34" height="48" rx="5" fill="#6366f1" stroke="#9ca3af"/>
+    <rect x="162" y="207" width="34" height="48" rx="5" fill="#6366f1" stroke="#9ca3af"/>
+    <rect x="202" y="207" width="34" height="48" rx="5" fill="#6366f1" stroke="#9ca3af"/>
+    <rect x="242" y="207" width="34" height="48" rx="5" fill="#6366f1" stroke="#9ca3af"/>
+    <rect x="282" y="207" width="34" height="48" rx="5" fill="#6366f1" stroke="#9ca3af"/>
+    <text x="200" y="316" font-size="28" fill="#a5b4fc">全件を見る</text>
+    <rect x="372" y="108" width="296" height="248" rx="14" fill="#1f2937" stroke="#6b7280"/>
+    <text x="520" y="165" font-size="32" fill="#f3f4f6">索引検索</text>
+    <rect x="402" y="207" width="34" height="48" rx="5" fill="#374151" stroke="#9ca3af"/>
+    <rect x="442" y="207" width="34" height="48" rx="5" fill="#374151" stroke="#9ca3af"/>
+    <rect x="482" y="207" width="34" height="48" rx="5" fill="#374151" stroke="#9ca3af"/>
+    <rect x="522" y="207" width="34" height="48" rx="5" fill="#6366f1" stroke="#9ca3af"/>
+    <rect x="562" y="207" width="34" height="48" rx="5" fill="#374151" stroke="#9ca3af"/>
+    <rect x="602" y="207" width="34" height="48" rx="5" fill="#374151" stroke="#9ca3af"/>
+    <text x="520" y="316" font-size="28" fill="#a5b4fc">候補を絞る</text>
+  </g>
+</svg>

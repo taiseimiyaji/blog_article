@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-labelledby="title desc">
+  <title id="title">処理時間の内訳</title>
+  <desc id="desc">合計100msのうち通信60ms、計算30ms、保存10ms</desc>
+  <rect width="720" height="400" rx="20" fill="#111827"/>
+  <g font-family="system-ui, sans-serif" font-weight="600" text-anchor="middle">
+    <text x="360" y="65" font-size="36" fill="#f3f4f6">処理時間の内訳</text>
+    <rect x="48" y="132" width="372" height="72" rx="4" fill="#6366f1" stroke="#6366f1"/>
+    <rect x="422" y="132" width="185" height="72" rx="4" fill="#8b5cf6" stroke="#8b5cf6"/>
+    <rect x="609" y="132" width="63" height="72" rx="4" fill="#06b6d4" stroke="#06b6d4"/>
+    <circle cx="99" cy="264" r="10" fill="#6366f1"/>
+    <text x="150" y="274" font-size="28" fill="#f3f4f6">通信</text>
+    <text x="150" y="326" font-size="36" fill="#a5b4fc">60 ms</text>
+    <circle cx="309" cy="264" r="10" fill="#8b5cf6"/>
+    <text x="360" y="274" font-size="28" fill="#f3f4f6">計算</text>
+    <text x="360" y="326" font-size="36" fill="#a5b4fc">30 ms</text>
+    <circle cx="519" cy="264" r="10" fill="#06b6d4"/>
+    <text x="570" y="274" font-size="28" fill="#f3f4f6">保存</text>
+    <text x="570" y="326" font-size="36" fill="#a5b4fc">10 ms</text>
+  </g>
+</svg>
