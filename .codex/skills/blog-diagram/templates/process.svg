@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-labelledby="title desc">
+  <title id="title">記事を公開する手順</title>
+  <desc id="desc">下書きを作成し、校正してから公開する</desc>
+  <rect width="720" height="400" rx="20" fill="#111827"/>
+  <g font-family="system-ui, sans-serif" font-weight="600" text-anchor="middle">
+    <text x="360" y="65" font-size="36" fill="#f3f4f6">記事を公開する手順</text>
+    <text x="126" y="160" font-size="28" fill="#a5b4fc">01</text>
+    <rect x="30" y="205" width="192" height="76" rx="14" fill="#1f2937" stroke="#6b7280"/>
+    <text x="126" y="253" font-size="28" fill="#f3f4f6">下書き</text>
+    <path d="M226 243h32m-12 -12l12 12l-12 12" fill="none" stroke="#a5b4fc" stroke-width="4" stroke-linejoin="round"/>
+    <text x="360" y="160" font-size="28" fill="#a5b4fc">02</text>
+    <rect x="264" y="205" width="192" height="76" rx="14" fill="#1f2937" stroke="#6b7280"/>
+    <text x="360" y="253" font-size="28" fill="#f3f4f6">校正</text>
+    <path d="M460 243h32m-12 -12l12 12l-12 12" fill="none" stroke="#a5b4fc" stroke-width="4" stroke-linejoin="round"/>
+    <text x="594" y="160" font-size="28" fill="#a5b4fc">03</text>
+    <rect x="498" y="205" width="192" height="76" rx="14" fill="#3730a3" stroke="#6b7280"/>
+    <text x="594" y="253" font-size="28" fill="#f3f4f6">公開</text>
+  </g>
+</svg>

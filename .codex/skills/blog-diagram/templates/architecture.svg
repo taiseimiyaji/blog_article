@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-labelledby="title desc">
+  <title id="title">リクエストの経路</title>
+  <desc id="desc">ブラウザからAPIを呼び、APIがDBとキャッシュを参照する</desc>
+  <rect width="720" height="400" rx="20" fill="#111827"/>
+  <g font-family="system-ui, sans-serif" font-weight="600" text-anchor="middle">
+    <text x="360" y="65" font-size="36" fill="#f3f4f6">リクエストの経路</text>
+    <path d="M214 227H268 M254 215L268 227L254 239 M460 227H488V152H512 M488 227V302H512 M500 140L512 152L500 164 M500 290L512 302L500 314" fill="none" stroke="#a5b4fc" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="22" y="189" width="192" height="76" rx="14" fill="#1f2937" stroke="#6b7280"/>
+    <text x="118" y="237" font-size="28" fill="#f3f4f6">ブラウザ</text>
+    <rect x="268" y="189" width="192" height="76" rx="14" fill="#3730a3" stroke="#6b7280"/>
+    <text x="364" y="237" font-size="28" fill="#f3f4f6">API</text>
+    <rect x="512" y="114" width="192" height="76" rx="14" fill="#1f2937" stroke="#6b7280"/>
+    <text x="608" y="162" font-size="28" fill="#f3f4f6">DB</text>
+    <rect x="512" y="264" width="192" height="76" rx="14" fill="#1f2937" stroke="#6b7280"/>
+    <text x="608" y="312" font-size="28" fill="#f3f4f6">キャッシュ</text>
+  </g>
+</svg>
