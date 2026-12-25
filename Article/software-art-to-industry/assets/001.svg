@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-labelledby="title desc">
+  <title id="title">コードレビューの責務を分ける</title>
+  <desc id="desc">型や規約はツールで検証し、設計思想との整合性はAIレビューで確認する。設計上のトレードオフは人間が判断する。</desc>
+  <rect width="720" height="400" rx="20" fill="#111827"/>
+  <g font-family="system-ui, sans-serif" font-weight="600" font-size="28" text-anchor="middle" fill="#f3f4f6">
+    <text x="360" y="58" font-size="36">コードレビューの責務を分ける</text>
+    <path d="M48 82V327 M48 119H86 M48 223H86 M48 327H86" fill="none" stroke="#a5b4fc" stroke-width="4"/>
+    <g transform="translate(0 79)">
+      <rect x="84" width="612" height="80" rx="14" fill="#1f2937" stroke="#6b7280"/>
+      <text x="237" y="50">型や規約</text>
+      <path d="M390 17V63" stroke="#6b7280" stroke-width="2"/>
+      <text x="543" y="50" fill="#a5b4fc">型チェック・Lint</text>
+    </g>
+    <g transform="translate(0 183)">
+      <rect x="84" width="612" height="80" rx="14" fill="#1f2937" stroke="#6b7280"/>
+      <text x="237" y="50">設計思想との整合性</text>
+      <path d="M390 17V63" stroke="#6b7280" stroke-width="2"/>
+      <text x="543" y="50" fill="#a5b4fc">Skills・AIレビュー</text>
+    </g>
+    <g transform="translate(0 287)">
+      <rect x="84" width="612" height="80" rx="14" fill="#1f2937" stroke="#6b7280"/>
+      <text x="237" y="50">設計上の得失</text>
+      <path d="M390 17V63" stroke="#6b7280" stroke-width="2"/>
+      <text x="543" y="50" fill="#a5b4fc">人間の判断</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+<svg font-family="-apple-system-body, ui-sans-serif, -apple-system, system-ui, &quot;Segoe UI&quot;, Helvetica, &quot;Apple Color Emoji&quot;, Arial, sans-serif, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;" font-weight="400" data-d-component="svg" fill="currentColor" style="color:rgb(237, 237, 237)" viewBox="0 0 340 255" width="100%" xmlns="http://www.w3.org/2000/svg">
+<title>工業化による専門性の適用範囲の拡大</title>
+<desc>従来は各担当者の専門性が個々のプロダクトに閉じていた。工業化後は共通開発基盤や品質基準、Skills、AIエージェントを通じて、一人の専門性を複数の製品に適用できる。</desc>
+<text x="170" y="15" text-anchor="middle" font-size="11" font-weight="600" fill="currentColor">従来：個別のプロダクトに閉じた専門性</text>
+<circle cx="58" cy="35" r="8" fill="#94a3b8"/>
+<path d="M45 56 Q45 45 58 45 Q71 45 71 56" fill="#94a3b8"/>
+<path d="M58 58 V71" stroke="currentColor" opacity=".4"/>
+<rect x="12" y="72" width="92" height="30" rx="4" stroke="#94a3b8" fill="#64748b" fill-opacity=".1"/>
+<text x="58" y="91" text-anchor="middle" font-size="10" fill="currentColor">プロダクト A</text>
+<circle cx="170" cy="35" r="8" fill="#94a3b8"/>
+<path d="M157 56 Q157 45 170 45 Q183 45 183 56" fill="#94a3b8"/>
+<path d="M170 58 V71" stroke="currentColor" opacity=".4"/>
+<rect x="124" y="72" width="92" height="30" rx="4" stroke="#94a3b8" fill="#64748b" fill-opacity=".1"/>
+<text x="170" y="91" text-anchor="middle" font-size="10" fill="currentColor">プロダクト B</text>
+<circle cx="282" cy="35" r="8" fill="#94a3b8"/>
+<path d="M269 56 Q269 45 282 45 Q295 45 295 56" fill="#94a3b8"/>
+<path d="M282 58 V71" stroke="currentColor" opacity=".4"/>
+<rect x="236" y="72" width="92" height="30" rx="4" stroke="#94a3b8" fill="#64748b" fill-opacity=".1"/>
+<text x="282" y="91" text-anchor="middle" font-size="10" fill="currentColor">プロダクト C</text>
+<path d="M170 109 V127 M165 122 L170 128 L175 122" stroke="currentColor" fill="none" opacity=".5"/>
+<text x="170" y="144" text-anchor="middle" font-size="11" font-weight="600" fill="currentColor">工業化後：専門性の適用範囲が拡大する</text>
+<circle cx="170" cy="160" r="8" fill="#0d9488"/>
+<path d="M157 180 Q157 170 170 170 Q183 170 183 180" fill="#0d9488"/>
+<path d="M170 181 V188" stroke="currentColor" opacity=".5"/>
+<rect x="15" y="189" width="310" height="26" rx="5" fill="#0d9488" fill-opacity=".12" stroke="#0d9488"/>
+<text x="170" y="206" text-anchor="middle" font-size="10" fill="currentColor">共通開発基盤・品質基準・Skills・AIエージェント</text>
+<path d="M34 215 V228" stroke="#0d9488"/>
+<rect x="5" y="229" width="58" height="23" rx="4" fill="#64748b" fill-opacity=".1" stroke="#94a3b8"/>
+<text x="34" y="244" text-anchor="middle" font-size="9" fill="currentColor">製品 A</text>
+<path d="M102 215 V228" stroke="#0d9488"/>
+<rect x="73" y="229" width="58" height="23" rx="4" fill="#64748b" fill-opacity=".1" stroke="#94a3b8"/>
+<text x="102" y="244" text-anchor="middle" font-size="9" fill="currentColor">製品 B</text>
+<path d="M170 215 V228" stroke="#0d9488"/>
+<rect x="141" y="229" width="58" height="23" rx="4" fill="#64748b" fill-opacity=".1" stroke="#94a3b8"/>
+<text x="170" y="244" text-anchor="middle" font-size="9" fill="currentColor">製品 C</text>
+<path d="M238 215 V228" stroke="#0d9488"/>
+<rect x="209" y="229" width="58" height="23" rx="4" fill="#64748b" fill-opacity=".1" stroke="#94a3b8"/>
+<text x="238" y="244" text-anchor="middle" font-size="9" fill="currentColor">製品 D</text>
+<path d="M306 215 V228" stroke="#0d9488"/>
+<rect x="277" y="229" width="58" height="23" rx="4" fill="#64748b" fill-opacity=".1" stroke="#94a3b8"/>
+<text x="306" y="244" text-anchor="middle" font-size="9" fill="currentColor">製品 E</text>
+</svg>
